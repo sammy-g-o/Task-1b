@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Card</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <article class="profile-card" data-testid="test-profile-card" aria-labelledby="profile-name">
+      <figure class="profile-card__avatar-wrap">
+        <img
+          data-testid="test-user-avatar"
+          class="profile-card__avatar"
+          id="avatar-img"
+          src="https://avatars.githubusercontent.com/u/9919?s=200&v=4"
+          alt="Portrait of Ada Lumen, smiling and wearing a navy blazer"
+        />
+        <figcaption class="profile-card__avatar-caption">Profile photo</figcaption>
+        <label class="profile-card__upload">
+          <span class="visually-hidden">Upload a new avatar image</span>
+          <input
+            type="file"
+            id="avatar-upload"
+            accept="image/*"
+            aria-label="Upload a new avatar image"
+          />
+          <span aria-hidden="true" class="profile-card__upload-btn">Change photo</span>
+        </label>
+      </figure>
+
+      <div class="profile-card__body">
+        <header class="profile-card__header">
+          <h2 id="profile-name" data-testid="test-user-name" class="profile-card__name">
+            Ada Lumen
+          </h2>
+          <p class="profile-card__role">Frontend Engineer · Lagos, NG</p>
+        </header>
+
+        <p data-testid="test-user-bio" class="profile-card__bio">
+          I build accessible, responsive interfaces with a love for clean semantics
+          and tiny, fast JavaScript. When I'm not shipping components, I'm probably
+          writing about them.
+        </p>
+
+        <p class="profile-card__time-row">
+          <span class="profile-card__time-label">Current time (ms):</span>
+          <time
+            data-testid="test-user-time"
+            id="user-time"
+            class="profile-card__time"
+            aria-live="polite"
+            aria-atomic="true"
+          >0</time>
+        </p>
+
+        <nav aria-label="Social links">
+          <ul data-testid="test-user-social-links" class="profile-card__socials">
+            <li>
+              <a
+                data-testid="test-user-social-twitter"
+                href="https://twitter.com/adalumen"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Twitter profile of Ada Lumen (opens in a new tab)"
+              >Twitter</a>
+            </li>
+            <li>
+              <a
+                data-testid="test-user-social-github"
+                href="https://github.com/adalumen"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub profile of Ada Lumen (opens in a new tab)"
+              >GitHub</a>
+            </li>
+            <li>
+              <a
+                data-testid="test-user-social-linkedin"
+                href="https://www.linkedin.com/in/adalumen/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn profile of Ada Lumen (opens in a new tab)"
+              >LinkedIn</a>
+            </li>
+            <li>
+              <a
+                data-testid="test-user-social-website"
+                href="https://adalumen.dev"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Personal website of Ada Lumen (opens in a new tab)"
+              >Website</a>
+            </li>
+          </ul>
+        </nav>
+
+        <section aria-labelledby="hobbies-heading" class="profile-card__section">
+          <h3 id="hobbies-heading" class="profile-card__section-title">Hobbies</h3>
+          <ul data-testid="test-user-hobbies" class="profile-card__list">
+            <li>Reading sci-fi novels</li>
+            <li>Trail running</li>
+            <li>Vinyl collecting</li>
+            <li>Baking sourdough</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="dislikes-heading" class="profile-card__section">
+          <h3 id="dislikes-heading" class="profile-card__section-title">Dislikes</h3>
+          <ul data-testid="test-user-dislikes" class="profile-card__list">
+            <li>Inaccessible websites</li>
+            <li>Unlabeled buttons</li>
+            <li>Tiny tap targets</li>
+            <li>Auto-playing audio</li>
+          </ul>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
